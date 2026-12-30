@@ -1,0 +1,47 @@
+window { background-color: transparent; }
+#sheet, #sheet * { font-family: "Ubuntu Sans","Noto Sans",sans-serif; font-size: 14px; color: #233b33; text-shadow: none; }
+#sheet { background-color: #fffdf6; border: 1px solid rgba(73,78,49,.23); border-radius: 19px; padding: 16px; box-shadow: 0 4px 10px rgba(16,31,23,.22); }
+#sheet .title { font-weight: 700; font-size: 23px; letter-spacing: -.6px; color: #172f27; }
+#sheet .subtitle { font-weight: 700; font-size: 17px; color: #1b3a2c; }
+#sheet .brand { color:#387250; font-weight:800; letter-spacing: 2px; font-size:13px; }
+#sheet .hint { font-size: 13px; color:#57645b; }
+#sheet .small { font-size:12px; color:#52675b; }
+#sheet .accent { font-weight:700; color:#336946; }
+#sheet .warning { font-size:13px; color:#9c4b20; }
+#sheet .body { color:#4a5b51; }
+#sheet button { transition: 90ms; padding: 7px 10px; margin: 0; min-width: 0; min-height: 22px; border-radius: 10px; border: 1px solid transparent; box-shadow:none; outline: none; background-image: none; background-color: transparent; }
+#sheet button label { font-weight: 600; }
+#sheet button:hover { background-color: #edece1; }
+#sheet button:active { background-color: #e0e4d4; }
+#sheet button.primary { border: 1px solid #244e37; background-color:#2c6346; padding: 9px 12px; }
+#sheet button.primary:hover { background-color:#225138; }
+#sheet button.primary label, #sheet button.primary image { color: #fffef7; }
+#sheet button.secondary { background-color: #f3f2e7; border: 1px solid #d9decf; }
+#sheet button.secondary:hover { background-color: #e6eadc; border-color: #97ad93; }
+#sheet button.close { min-width:26px; min-height:26px; padding:0; border-radius:14px; background-color: #f1efe6; }
+#sheet button.close:hover { background-color:#e0e6d8; }
+#sheet button.slim { padding:3px 6px; }
+#sheet button.slim label { font-size:13px; color:#42634f; }
+#sheet button.slim image {color:#476752;}
+#sheet .tabs { border-radius: 11px; background-color:#efefe3; padding:3px; }
+#sheet button.tab { padding: 4px 6px; min-height: 21px; border-radius:8px; }
+#sheet button.tab label { font-size:13px; color:#576259; }
+#sheet button.tab:hover { background:#e4e8db; }
+#sheet button.selected { background-color:#fffef9; border: 1px solid #d8decf; box-shadow: 0 1px 2px rgba(43,62,46,.1); }
+#sheet button.selected label {color: #225c40; }
+#sheet button:focus { border-color:#638861; }
+#sheet button.row { padding: 5px 7px; border-radius: 9px; }
+#sheet button.row .small { font-weight: normal; }
+#sheet button.chosen { background: #e8f0df; }
+#sheet button.chosen label { color:#265338; }
+#sheet .subcard { background-color:#eff3e7; border-radius: 13px; padding: 11px; }
+#sheet .rule { background-color:#e2e4d9; min-height: 1px; }
+#sheet entry { background: #fff; border-radius:10px; min-height: 37px; padding: 0 10px; border:1px solid #cdd4c5; box-shadow:none; }
+#sheet entry:focus { border:1px solid #628c69; box-shadow: 0 0 0 2px #e2ebd9; }
+#sheet scrolledwindow, #sheet viewport { background: transparent; border:0; }
+#bubble { background:rgba(22,42,32,.97); color:#fffcee; border-radius:14px; padding: 5px 10px; font: 700 13px 'Ubuntu Sans'; }
+#sheet button.weatherlink { padding: 1px 0; min-height: 18px; border-radius: 5px; }
+#sheet button.weatherlink label, #sheet button.weatherlink image { font-size: 13px; font-weight: 500; color: #38664c; }
+#sheet button.weatherlink:hover { background-color: #dce8d5; }
+#sheet switch:checked { background-image: none; background-color: #35674e; border-color: #35674e; }
+#sheet switch:checked image { color: #f2faef; }

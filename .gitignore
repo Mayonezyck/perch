@@ -1,0 +1,26 @@
+# Personal journals and settings
+perch.json
+running
+show
+stations/
+cache/
+.env
+.env.*
+*.log
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db
+
+# Generated packages and dependencies
+/dist/
+/packaging/build/
+/packaging/portable/
+/packaging/gtk.zip
+/packaging/gtk.part
+/packaging/downloads/
+/packaging/win/
+/packaging/remove.nsh
+/packaging/wizard.bmp
+/packaging/wizard.png

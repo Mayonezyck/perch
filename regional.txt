@@ -1,0 +1,424 @@
+# Scientific name | common name | drawing | palette | habitats | size | food if any
+# y backyard, w woods, f open country, p pond, c shore, s open ocean
+# Northern forests, mountains and the Pacific Northwest
+Poecile hudsonicus|Boreal Chickadee|chest|BEBU|yw|39|st
+Perisoreus canadensis|Canada Jay|jaygray|GWGX|yw|55|stm
+Pica hudsonia|Black-billed Magpie|magpie|KWKH|yf|57|t
+Pica nuttalli|Yellow-billed Magpie|magpie|KWKJ|yf|56|t
+Bombycilla cedrorum|Cedar Waxwing|wax|BFBG|yw|44
+Bombycilla garrulus|Bohemian Waxwing|wax|GGBX|yw|47
+Haemorhous cassinii|Cassin’s Finch|finch|MEUB|yw|43|sn
+Leucosticte tephrocotis|Gray-crowned Rosy-Finch|rosy|CPUU|yf|43|sn
+Loxia leucoptera|White-winged Crossbill|bar|RPRK|yw|43|s
+Loxia curvirostra|Red Crossbill|plain|MAMX|yw|45|s
+Picoides dorsalis|American Three-toed Woodpecker|downy|KWKK|w|49
+Picoides arcticus|Black-backed Woodpecker|hairy|KWKX|w|50
+Sphyrapicus varius|Yellow-bellied Sapsucker|hairy|REKK|yw|49|t
+Sphyrapicus ruber|Red-breasted Sapsucker|pied|RRKK|yw|49|t
+Sphyrapicus nuchalis|Red-naped Sapsucker|downy|REKK|w|48
+Melanerpes lewis|Lewis’s Woodpecker|plain|HPHH|wf|53
+Certhia americana|Brown Creeper|streak|BWBB|w|37
+Cinclus mexicanus|American Dipper|dipper|XCCX|p|42
+Regulus satrapa|Golden-crowned Kinglet|kinglet|OEOG|w|32
+Corthylio calendula|Ruby-crowned Kinglet|kinglet|OGOG|yw|33
+Psaltriparus minimus|Bushtit|plain|GECG|yw|34|t
+Nannus pacificus|Pacific Wren|wren|BUUB|w|34
+Nannus hiemalis|Winter Wren|wren|UBBB|w|34
+Tachycineta thalassina|Violet-green Swallow|swallow|HWHV|wf|40
+Ixoreus naevius|Varied Thrush|thrush|XACX|yw|50|m
+Catharus guttatus|Hermit Thrush|thrush|BEBU|w|44
+Catharus ustulatus|Swainson’s Thrush|thrush|BWEB|w|43
+Catharus fuscescens|Veery|thrush|UEUU|w|43
+Hylocichla mustelina|Wood Thrush|thrush|UWUB|w|46
+Piranga ludoviciana|Western Tanager|bar|RYOK|w|45
+Pheucticus chrysopeplus|Yellow Grosbeak|gros|YYOK|w|50
+Patagioenas fasciata|Band-tailed Pigeon|collar|GPCX|yw|56|s
+Chamaea fasciata|Wrentit|streak|GEBB|f|38
+Aechmophorus occidentalis|Western Grebe|grebe|KWXX|pc|52
+# Desert, chaparral, Great Plains and the Southwest
+Baeolophus ridgwayi|Juniper Titmouse|tit|GEGX|yw|40|st
+Baeolophus wollweberi|Bridled Titmouse|tit|XWGC|w|39
+Auriparus flaviceps|Verdin|verdin|YGCG|yf|34
+Campylorhynchus brunneicapillus|Cactus Wren|cactus|BWBB|yf|49|m
+Salpinctes obsoletus|Rock Wren|wren|GEGB|f|40
+Catherpes mexicanus|Canyon Wren|wren|UWUU|f|39
+Amphispiza bilineata|Black-throated Sparrow|bib|XWBG|yf|39|s
+Artemisiospiza nevadensis|Sagebrush Sparrow|streak|GWBX|f|40
+Spizella breweri|Brewer’s Sparrow|streak|BGBB|f|37
+Chondestes grammacus|Lark Sparrow|stripe|UEBB|yf|43|s
+Calamospiza melanocorys|Lark Bunting|pied|KKXK|f|43
+Pooecetes gramineus|Vesper Sparrow|streak|GEBB|f|41
+Passerculus sandwichensis|Savannah Sparrow|streak|BWUB|f|39
+Melospiza lincolnii|Lincoln’s Sparrow|streak|GEBU|wf|40
+Melospiza georgiana|Swamp Sparrow|rust|UGBG|pf|39
+Zonotrichia querula|Harris’s Sparrow|bib|KEUB|yf|45|s
+Spizella pusilla|Field Sparrow|rust|UEBG|f|39
+Spizella pallida|Clay-colored Sparrow|stripe|BEBB|f|38
+Aimophila ruficeps|Rufous-crowned Sparrow|rust|UBBG|f|41
+Pipilo chlorurus|Green-tailed Towhee|towhee|UGOO|yf|45|s
+Melozone crissalis|California Towhee|plain|BUBB|yf|48|s
+Melozone aberti|Abert’s Towhee|plain|GBBB|yf|49|s
+Toxostoma curvirostre|Curve-billed Thrasher|curve|GEBG|yf|52|m
+Toxostoma crissale|Crissal Thrasher|curve|GGBG|f|53
+Toxostoma bendirei|Bendire’s Thrasher|curve|BEBB|f|50
+Oreoscoptes montanus|Sage Thrasher|thrush|GEGG|f|46
+Toxostoma rufum|Brown Thrasher|thrush|UWUU|yf|51|m
+Cardinalis sinuatus|Pyrrhuloxia|cardinal|GPGU|yf|51|s
+Phainopepla nitens|Phainopepla|tit|KKKX|f|46
+Dryobates scalaris|Ladder-backed Woodpecker|zebra|RWXK|yf|45|t
+Dryobates nuttallii|Nuttall’s Woodpecker|downy|KEXK|yw|44|t
+Spinus lawrencei|Lawrence’s Goldfinch|siskin|KYGX|yf|37|ns
+Passerina amoena|Lazuli Bunting|bar|LALJ|yf|40|s
+Passerina caerulea|Blue Grosbeak|gros|JJLX|yf|46|s
+Eremophila alpestris|Horned Lark|lark|BEBB|f|42
+Sturnella neglecta|Western Meadowlark|meadow|BYYB|f|48
+Sturnella magna|Eastern Meadowlark|meadow|UYBB|f|48
+Dolichonyx oryzivorus|Bobolink|bobolink|KKWK|f|42
+Xanthocephalus xanthocephalus|Yellow-headed Blackbird|pied|YKKK|fp|49
+Quiscalus mexicanus|Great-tailed Grackle|grackle|VXVJ|yf|56|s
+Quiscalus major|Boat-tailed Grackle|grackle|JKKV|yc|54|s
+Euphagus cyanocephalus|Brewer’s Blackbird|grackle|VHHK|yf|47|s
+Euphagus carolinus|Rusty Blackbird|grackle|XKXB|wp|46
+Lanius ludovicianus|Loggerhead Shrike|mask|GWCK|f|44
+Lanius borealis|Northern Shrike|mask|CWGX|f|46
+Zenaida aurita|Zenaida Dove|dove|BPUU|yf|47|s
+Columbina inca|Inca Dove|dove|GEGB|yf|42|s
+Columbina passerina|Common Ground Dove|dove|PEUB|yf|39|s
+Leptotila verreauxi|White-tipped Dove|dove|GPGG|yw|51|s
+Cyanocorax yncas|Green Jay|scrub|JYIH|yw|53|s
+Cyanocorax morio|Brown Jay|plain|BWBB|w|56
+Icterus cucullatus|Hooded Oriole|bar|AAAK|yw|45
+Icterus spurius|Orchard Oriole|bar|KUKX|yw|43|m
+Icterus parisorum|Scott’s Oriole|bar|KYKK|wf|47
+Icterus gularis|Altamira Oriole|bar|AAUK|yw|51
+Icterus graduacauda|Audubon’s Oriole|bar|KYYK|w|46
+Pitangus sulphuratus|Great Kiskadee|stripe|KYUB|wp|50
+Pyrocephalus rubinus|Vermilion Flycatcher|mask|RRBB|f|40
+Sayornis saya|Say’s Phoebe|plain|GAGX|yf|43
+Sayornis nigricans|Black Phoebe|phoebe|KWXK|yp|42
+Sayornis phoebe|Eastern Phoebe|phoebe|XEBB|ywp|43
+Tyrannus vociferans|Cassin’s Kingbird|kingbird|XYYG|f|49
+Tyrannus verticalis|Western Kingbird|kingbird|GYCX|f|48
+Tyrannus tyrannus|Eastern Kingbird|kingbird|KWXK|f|48
+Tyrannus forficatus|Scissor-tailed Flycatcher|scissor|GPCX|f|51
+Myiarchus crinitus|Great Crested Flycatcher|tit|BYBU|w|47
+Myiarchus cinerascens|Ash-throated Flycatcher|tit|GEGB|wf|46
+Contopus virens|Eastern Wood-Pewee|bar|GEGX|w|41
+Contopus sordidulus|Western Wood-Pewee|bar|XEBX|w|41
+Empidonax minimus|Least Flycatcher|bar|GEBX|w|37
+Empidonax traillii|Willow Flycatcher|bar|BWBG|wf|39
+# Warblers, vireos, woodland and edge
+Setophaga coronata|Yellow-rumped Warbler|rump|CWGX|yw|38|t
+Setophaga aestiva|Northern Yellow Warbler|streak|YYYO|wp|36
+Setophaga petechia|Mangrove Yellow Warbler|streak|UYOO|w|36
+Setophaga pinus|Pine Warbler|bar|YYOG|yw|38|t
+Setophaga palmarum|Palm Warbler|rust|UYOX|f|38
+Setophaga ruticilla|American Redstart|redstart|KKKK|w|38
+Setophaga pensylvanica|Chestnut-sided Warbler|stripe|YWOG|w|37
+Setophaga fusca|Blackburnian Warbler|stripe|KAKK|w|37
+Setophaga virens|Black-throated Green Warbler|bib|YWOK|w|37
+Setophaga caerulescens|Black-throated Blue Warbler|bib|JWLK|w|38
+Setophaga magnolia|Magnolia Warbler|rump|CYKK|w|37
+Setophaga striata|Blackpoll Warbler|streak|KWGX|w|38
+Setophaga castanea|Bay-breasted Warbler|stripe|UUGX|w|38
+Setophaga dominica|Yellow-throated Warbler|stripe|KYCK|w|38
+Setophaga tigrina|Cape May Warbler|streak|UYOK|w|37
+Setophaga discolor|Prairie Warbler|stripe|YYOG|f|36
+Setophaga americana|Northern Parula|parula|CYCG|w|34
+Setophaga citrina|Hooded Warbler|hood|KYOG|w|38
+Setophaga townsendi|Townsend’s Warbler|mask|YYOX|w|38
+Setophaga occidentalis|Hermit Warbler|bib|YWGX|w|37
+Setophaga graciae|Grace’s Warbler|stripe|GYCG|w|36
+Geothlypis trichas|Common Yellowthroat|mask|OYOX|fp|37
+Geothlypis formosa|Kentucky Warbler|mask|KYOO|w|38
+Cardellina pusilla|Wilson’s Warbler|cap|YYOO|w|35
+Cardellina canadensis|Canada Warbler|necklace|CYCC|w|37
+Cardellina rubrifrons|Red-faced Warbler|mask|RWCG|w|38
+Leiothlypis celata|Orange-crowned Warbler|kinglet|OYOX|w|36
+Leiothlypis ruficapilla|Nashville Warbler|ring|CYOO|w|36
+Leiothlypis peregrina|Tennessee Warbler|stripe|GWOO|w|36
+Mniotilta varia|Black-and-white Warbler|stripe|KWKK|w|38
+Seiurus aurocapilla|Ovenbird|thrush|OWOB|w|41
+Parkesia noveboracensis|Northern Waterthrush|streak|BEBB|wp|40
+Protonotaria citrea|Prothonotary Warbler|plain|YYOC|wp|38
+Vermivora cyanoptera|Blue-winged Warbler|bar|YYOC|wf|36
+Vireo olivaceus|Red-eyed Vireo|stripe|GWOO|w|40
+Vireo gilvus|Eastern Warbling Vireo|stripe|GWOG|w|39
+Vireo griseus|White-eyed Vireo|ring|OWOG|w|38
+Vireo flavifrons|Yellow-throated Vireo|bar|OYOG|w|39
+Vireo solitarius|Blue-headed Vireo|ring|CWOX|w|39
+Polioptila caerulea|Blue-gray Gnatcatcher|ring|CWCK|w|36
+Piranga olivacea|Scarlet Tanager|plain|RRRK|w|45
+Piranga rubra|Summer Tanager|plain|RRMD|w|46
+Sitta pusilla|Brown-headed Nuthatch|nuthatch|BECC|yw|36|st
+Sitta pygmaea|Pygmy Nuthatch|nuthatch|XECG|yw|35|st
+Leuconotopicus borealis|Red-cockaded Woodpecker|downy|KWXK|w|46
+Coccyzus americanus|Yellow-billed Cuckoo|plain|BWBG|w|53
+Hirundo rustica|Barn Swallow|swallow|JEJJ|fp|42
+Tachycineta bicolor|Tree Swallow|swallow|TWTJ|fp|41
+Petrochelidon pyrrhonota|Cliff Swallow|swallow|JUJK|fp|41
+Petrochelidon fulva|Cave Swallow|swallow|UWGJ|fp|40
+Progne subis|Purple Martin|swallow|VVJK|fp|46
+Stelgidopteryx serripennis|Northern Rough-winged Swallow|swallow|BEBB|fp|41
+Riparia riparia|Bank Swallow|swallow|BWBB|fp|39
+Archilochus colubris|Ruby-throated Hummingbird|hummer|HWHH|yw|33
+Archilochus alexandri|Black-chinned Hummingbird|hummer|HWHO|yw|34
+Calypte anna|Anna’s Hummingbird|hummer|MGOH|yw|36
+Calypte costae|Costa’s Hummingbird|hummer|VWHH|yf|33
+Selasphorus rufus|Rufous Hummingbird|hummer|UAUU|yw|34
+Selasphorus sasin|Allen’s Hummingbird|hummer|HAHU|yf|34
+Selasphorus platycercus|Broad-tailed Hummingbird|hummer|HWOO|yw|35
+Selasphorus calliope|Calliope Hummingbird|hummer|OWHX|yw|32
+Cynanthus latirostris|Broad-billed Hummingbird|hummer|THHJ|yw|35
+Amazilia yucatanensis|Buff-bellied Hummingbird|hummer|HFOH|yw|36
+Vireo swainsoni|Western Warbling Vireo|stripe|GEOG|w|39
+Eugenes fulgens|Rivoli’s Hummingbird|hummer|VHHK|yw|39
+# Islands, coastal forests and Caribbean
+Himatione sanguinea|ʻApapane|honey|RRRK|w|40
+Drepanis coccinea|ʻIʻiwi|honey|RRDK|w|42
+Chlorodrepanis virens|Hawaiʻi ʻAmakihi|honey|YYOO|w|36
+Chlorodrepanis flava|Oʻahu ʻAmakihi|honey|OYOO|w|36
+Chlorodrepanis stejnegeri|Kauaʻi ʻAmakihi|honey|OIOO|w|37
+Loxops coccineus|Hawaiʻi ʻAkepa|plain|SSSO|w|34
+Chasiempis sandwichensis|Hawaiʻi ʻElepaio|bar|UEBB|w|38
+Chasiempis ibidis|Oʻahu ʻElepaio|bar|BWEB|w|38
+Chasiempis sclateri|Kauaʻi ʻElepaio|bar|GWBB|w|38
+Myadestes obscurus|ʻŌmaʻo|plain|BGGB|w|44
+Paroaria coronata|Red-crested Cardinal|tit|RWCX|yf|46|s
+Paroaria capitata|Yellow-billed Cardinal|plain|RWKK|yf|42|s
+Padda oryzivora|Java Sparrow|sparrow|KPCG|yf|40|s
+Estrilda astrild|Common Waxbill|mask|GEGB|yf|33|n
+Lonchura punctulata|Scaly-breasted Munia|streak|UEBB|yf|35|sn
+Lonchura atricapilla|Chestnut Munia|plain|KUUU|yf|35|sn
+Euodice cantans|African Silverbill|plain|BEGB|yf|35|sn
+Crithagra mozambica|Yellow-fronted Canary|siskin|YYOO|yf|36|n
+Geopelia striata|Zebra Dove|zebradove|GEBB|yf|42|s
+Copsychus malabaricus|White-rumped Shama|shama|KUKJ|yw|48|m
+Leiothrix lutea|Red-billed Leiothrix|plain|OAOI|w|40
+Pycnonotus jocosus|Red-whiskered Bulbul|tit|KWBB|yw|45
+Horornis diphone|Japanese Bush Warbler|stripe|GEBB|wf|39
+Agapornis roseicollis|Rosy-faced Lovebird|parrot|PIIH|yf|41|s
+Amazona viridigenalis|Red-crowned Amazon|parrot|RIIH|yw|55|s
+Psittacara erythrogenys|Red-masked Parakeet|parrot|RIIJ|yw|52|s
+Coereba flaveola|Bananaquit|stripe|KYXX|yw|36
+Quiscalus niger|Greater Antillean Grackle|grackle|VKVK|yf|48|s
+Quiscalus lugubris|Carib Grackle|grackle|KXXK|yf|46|s
+Tyrannus dominicensis|Gray Kingbird|kingbird|GWGX|yf|48
+Melanerpes portoricensis|Puerto Rican Woodpecker|plain|KUKK|w|49
+Melopyrrha portoricensis|Puerto Rican Bullfinch|gros|KDKK|w|42
+Icterus portoricensis|Puerto Rican Oriole|bar|KKYK|w|46
+Setophaga adelaidae|Adelaide’s Warbler|stripe|GYCC|w|36
+Tiaris olivaceus|Yellow-faced Grassquit|bib|YOOB|yf|35|s
+Melanospiza bicolor|Black-faced Grassquit|plain|KXOO|yf|36|s
+Patagioenas squamosa|Scaly-naped Pigeon|pigeon|VPCG|w|54
+Margarops fuscatus|Pearly-eyed Thrasher|thrush|BWBB|yw|51
+Orthorhyncus cristatus|Antillean Crested Hummingbird|hummer|HHHK|yw|34
+Eulampis holosericeus|Green-throated Carib|hummer|HHHJ|yw|36
+Aplonis opaca|Micronesian Starling|plain|HHKX|yw|45
+Zosterops conspicillatus|Bridled White-eye|ring|OGOO|w|35
+Cleptornis marchei|Golden White-eye|ring|AYYO|w|36
+Myzomela rubratra|Micronesian Myzomela|honey|RRDK|w|36
+Dicrurus macrocercus|Black Drongo|scissor|KKKK|f|48
+Streptopelia dusumieri|Philippine Collared-Dove|collar|GEBB|yf|47|s
+Ducula pacifica|Pacific Imperial Pigeon|pigeon|GEHH|w|54
+Acridotheres fuscus|Jungle Myna|myna|XGBX|yf|46
+Foulehaio carunculatus|Polynesian Wattled Honeyeater|honey|OBOB|w|43
+Todiramphus sacer|Pacific Kingfisher|kingfisher|TWTT|wc|47
+Todiramphus albicilla|Mariana Kingfisher|kingfisher|WWTT|wc|48
+# Open ground, farmland, brush and high latitudes
+Plectrophenax nivalis|Snow Bunting|pied|WWKK|fc|41
+Calcarius lapponicus|Lapland Longspur|bib|KWUB|f|40
+Geococcyx californianus|Greater Roadrunner|road|BWBB|f|58
+Callipepla gambelii|Gambel’s Quail|quail|UFCG|f|47
+Callipepla californica|California Quail|quail|XECB|f|47
+Colinus virginianus|Northern Bobwhite|quail|BEUB|f|43
+Phasianus colchicus|Ring-necked Pheasant|fowl|HUUB|f|56
+Gallus gallus|Red Junglefowl|fowl|UASK|f|55
+Francolinus francolinus|Black Francolin|grouse|KKUB|f|46
+Bonasa umbellus|Ruffed Grouse|grouse|BEGB|wf|52
+Canachites canadensis|Spruce Grouse|grouse|KXGX|w|50
+Tympanuchus phasianellus|Sharp-tailed Grouse|grouse|BEBB|f|52
+Lagopus lagopus|Willow Ptarmigan|grouse|UWBX|f|49
+Lagopus muta|Rock Ptarmigan|grouse|GWGX|f|48
+Meleagris gallopavo|Wild Turkey|turkey|CBBX|wf|59
+# Perched raptors
+Haliaeetus leucocephalus|Bald Eagle|hawk|WUBB|wpc|59
+Aquila chrysaetos|Golden Eagle|hawk|UBBX|wf|59
+Pandion haliaetus|Osprey|hawk|WWBB|pc|56
+Buteo lineatus|Red-shouldered Hawk|hawk|BUBX|w|54
+Buteo platypterus|Broad-winged Hawk|hawk|BEBB|w|52
+Buteo swainsoni|Swainson’s Hawk|hawk|XEBX|f|55
+Buteo lagopus|Rough-legged Hawk|hawk|EWBX|f|55
+Buteo regalis|Ferruginous Hawk|hawk|EWWU|f|57
+Buteo solitarius|Hawaiian Hawk|hawk|BEGX|w|52
+Parabuteo unicinctus|Harris’s Hawk|hawk|KKUK|f|55
+Astur atricapillus|American Goshawk|hawk|XCGX|w|56
+Accipiter striatus|Sharp-shinned Hawk|hawk|CUCX|w|47
+Circus hudsonius|Northern Harrier|hawk|CWCC|f|53
+Falco sparverius|American Kestrel|hawk|CEUC|f|43
+Falco peregrinus|Peregrine Falcon|hawk|KECX|fc|51
+Falco columbarius|Merlin|hawk|CECX|wf|45
+Falco mexicanus|Prairie Falcon|hawk|BEGB|f|50
+Elanus leucurus|White-tailed Kite|hawk|WWCX|f|49
+Ictinia mississippiensis|Mississippi Kite|hawk|CGCX|wf|50
+Cathartes aura|Turkey Vulture|hawk|RKBX|wf|58
+Coragyps atratus|Black Vulture|hawk|XKKK|wf|58
+Caracara plancus|Crested Caracara|hawk|KWBK|f|56
+Tyto furcata|American Barn Owl|owl|EWEB|w|51
+Strix nebulosa|Great Gray Owl|owl|GCGX|w|58
+Strix occidentalis|Spotted Owl|owl|BEBB|w|52
+Megascops kennicottii|Western Screech-Owl|owl|GEBG|w|42
+Bubo scandiacus|Snowy Owl|owl|WWWC|fc|55
+Surnia ulula|Northern Hawk Owl|owl|XEGB|wf|49
+Athene cunicularia|Burrowing Owl|owl|BEBU|f|39
+Asio flammeus|Short-eared Owl|owl|EEUB|f|50
+# Waterfowl palettes specify neck, head, wing, flank, bill, breast
+Branta sandvicensis|Hawaiian Goose|goose|EKBEKB|pfc|54
+Branta bernicla|Brant|goose|KKBGKK|cs|51
+Anser albifrons|Greater White-fronted Goose|goose|BBBGPG|pc|55
+Anser canagicus|Emperor Goose|goose|WWXCPG|pc|55
+Anser rossii|Ross’s Goose|goose|WWWWPW|p|52
+Spatula clypeata|Northern Shoveler|duck|HHXUKW|p|46
+Spatula cyanoptera|Cinnamon Teal|duck|UUBUKU|p|43
+Spatula discors|Blue-winged Teal|duck|CCBEKG|p|43
+Mareca strepera|Gadwall|duck|GGBGKG|p|46
+Mareca penelope|Eurasian Wigeon|duck|UUGGCP|pc|46
+Anas crecca|Green-winged Teal|duck|UUBGKE|pc|41
+Anas acuta|Northern Pintail|duck|WUBGCW|pc|47
+Anas bahamensis|White-cheeked Pintail|duck|EEBBXB|p|45
+Aythya collaris|Ring-necked Duck|duck|KKKGCK|p|44
+Aythya affinis|Lesser Scaup|duck|KVGGCK|pc|45
+Aythya marila|Greater Scaup|duck|KHGWCK|pc|47
+Aythya americana|Redhead|duck|KUGGCK|p|47
+Aythya valisineria|Canvasback|duck|KUGWKK|p|48
+Oxyura jamaicensis|Ruddy Duck|duck|UKBULU|p|43
+Bucephala islandica|Barrow’s Goldeneye|duck|KVKWKW|pc|46
+Mergus serrator|Red-breasted Merganser|duck|HHXWRU|pc|49
+Clangula hyemalis|Long-tailed Duck|duck|WWKWPK|pcs|46
+Histrionicus histrionicus|Harlequin Duck|duck|JJXUXJ|cs|44
+Melanitta perspicillata|Surf Scoter|duck|KKKKSK|cs|48
+Melanitta americana|Black Scoter|duck|KKKKYK|cs|47
+Melanitta deglandi|White-winged Scoter|duck|KKXKAK|cs|49
+Somateria mollissima|Common Eider|duck|WWXKYW|cs|50
+Somateria spectabilis|King Eider|duck|WCKKRW|cs|49
+Somateria fischeri|Spectacled Eider|duck|WHXGAG|cs|48
+Cairina moschata|Muscovy Duck|duck|KKHKPK|p|51
+Dendrocygna autumnalis|Black-bellied Whistling-Duck|duck|UGUKRU|p|47
+Dendrocygna bicolor|Fulvous Whistling-Duck|duck|FFBFAF|p|46
+Fulica alai|Hawaiian Coot|duck|KKXXWK|p|43
+Gallinula galeata|Common Gallinule|duck|KKXXRK|p|43
+Porphyrio martinica|Purple Gallinule|duck|VVHVRJ|p|43
+# Wetland, coast and pelagic
+Cistothorus palustris|Eastern Marsh Wren|wren|BEBU|p|36
+Cistothorus paludicola|Western Marsh Wren|wren|UEBB|p|36
+Cistothorus stellaris|Sedge Wren|wren|BEBB|f|35
+Sturnella lilianae|Chihuahuan Meadowlark|meadow|BYYG|f|47
+Leuconotopicus arizonae|Arizona Woodpecker|hairy|BEBB|w|46
+Melanerpes aurifrons|Golden-fronted Woodpecker|zebra|YEXK|yw|51|t
+Aegolius funereus|Boreal Owl|owl|BWGB|w|44
+Gymnasio nudipes|Puerto Rican Owl|owl|UEBU|w|45
+Micrathene whitneyi|Elf Owl|owl|GEBB|w|36
+Glaucidium gnoma|Northern Pygmy-Owl|owl|BEBB|w|39
+Megaceryle alcyon|Belted Kingfisher|kingfisher|CWCX|pc|50
+Megaceryle torquata|Ringed Kingfisher|kingfisher|CUCX|p|52
+Chloroceryle americana|Green Kingfisher|kingfisher|HWHH|p|43
+Gavia immer|Common Loon|loon|KWXK|pcs|51
+Gavia stellata|Red-throated Loon|loon|CWGX|cs|48
+Gavia pacifica|Pacific Loon|loon|CWKK|pcs|48
+Podilymbus podiceps|Pied-billed Grebe|grebe|BEBB|p|39
+Podiceps auritus|Horned Grebe|grebe|KUXK|pc|44
+Podiceps nigricollis|Eared Grebe|grebe|KKUK|pc|43
+Podiceps grisegena|Red-necked Grebe|grebe|KUXX|pc|47
+Aechmophorus clarkii|Clark’s Grebe|grebe|WWXX|p|51
+Nannopterum auritum|Double-crested Cormorant|cormorant|KKXK|pc|52
+Nannopterum brasilianum|Neotropic Cormorant|cormorant|KKKK|pc|47
+Urile pelagicus|Pelagic Cormorant|cormorant|KHKX|cs|48
+Urile penicillatus|Brandt’s Cormorant|cormorant|KXKK|cs|50
+Phalacrocorax carbo|Great Cormorant|cormorant|KKXX|cs|54
+Anhinga anhinga|Anhinga|cormorant|KKKG|p|50
+Pelecanus erythrorhynchos|American White Pelican|pelican|WWWW|pc|60
+Pelecanus occidentalis|Brown Pelican|pelican|EGGX|cs|56
+Ardea ibis|Western Cattle-Egret|heron|AWWW|pf|44
+Nycticorax nycticorax|Black-crowned Night Heron|heron|KWCC|pc|45
+Nyctanassa violacea|Yellow-crowned Night Heron|heron|EGCC|pc|46
+Egretta caerulea|Little Blue Heron|heron|VCCJ|pc|47
+Egretta tricolor|Tricolored Heron|heron|CWCC|pc|48
+Egretta rufescens|Reddish Egret|heron|UUGC|c|49
+Egretta sacra|Pacific Reef Heron|heron|XCCX|c|49
+Butorides virescens|Green Heron|heron|HUHH|p|41
+Botaurus lentiginosus|American Bittern|heron|BEBB|p|46
+Eudocimus albus|White Ibis|ibis|WWWW|pc|48
+Plegadis chihi|White-faced Ibis|ibis|UUHH|p|48
+Plegadis falcinellus|Glossy Ibis|ibis|UUHX|p|48
+Platalea ajaja|Roseate Spoonbill|spoonbill|WQQP|pc|52
+Mycteria americana|Wood Stork|stork|XWWK|p|56
+Antigone canadensis|Sandhill Crane|crane|GCGX|fp|58
+Himantopus mexicanus|Black-necked Stilt|stilt|KWKK|pc|45
+Recurvirostra americana|American Avocet|stilt|UWWK|pc|46
+Tringa semipalmata|Willet|wader|GWGG|c|45
+Tringa flavipes|Lesser Yellowlegs|wader|BWGG|pc|39
+Tringa melanoleuca|Greater Yellowlegs|wader|GWEG|pc|42
+Tringa solitaria|Solitary Sandpiper|wader|BWBB|p|37
+Tringa incana|Wandering Tattler|wader|GWGX|c|39
+Arenaria interpres|Ruddy Turnstone|wader|KWUK|c|39
+Limnodromus scolopaceus|Long-billed Dowitcher|wader|BUBB|pc|41
+Limnodromus griseus|Short-billed Dowitcher|wader|BFBG|c|40
+Numenius americanus|Long-billed Curlew|wader|BFBB|cf|48
+Numenius hudsonicus|Hudsonian Whimbrel|wader|GEBB|c|45
+Limosa fedoa|Marbled Godwit|wader|BEBB|c|44
+Calidris mauri|Western Sandpiper|wader|UWGB|c|33
+Calidris ptilocnemis|Rock Sandpiper|wader|XEGX|c|35
+Calidris melanotos|Pectoral Sandpiper|wader|BWBG|pc|35
+Calidris canutus|Red Knot|wader|GUGG|c|39
+Calidris fuscicollis|White-rumped Sandpiper|wader|BWGB|c|35
+Pluvialis fulva|Pacific Golden-Plover|wader|BKEB|cf|42
+Pluvialis dominica|American Golden-Plover|wader|UKBB|cf|42
+Pluvialis squatarola|Black-bellied Plover|wader|GKCG|c|43
+Charadrius semipalmatus|Semipalmated Plover|wader|BWBB|c|37
+Charadrius melodus|Piping Plover|wader|EWEG|c|35
+Haematopus palliatus|American Oystercatcher|wader|KWBB|c|46
+Haematopus bachmani|Black Oystercatcher|wader|KXKX|c|45
+Gallinago delicata|Wilson’s Snipe|wader|BEBB|p|40
+Larus hyperboreus|Glaucous Gull|gull|WWGG|cs|50
+Larus glaucoides|Iceland Gull|gull|WWCG|cs|48
+Larus brachyrhynchus|Short-billed Gull|gull|WWCC|cs|44
+Leucophaeus pipixcan|Franklin’s Gull|gull|KWCC|pc|43
+Rissa tridactyla|Black-legged Kittiwake|gull|WWCC|cs|44
+Sterna paradisaea|Arctic Tern|tern|KWCC|cs|42
+Sterna forsteri|Forster’s Tern|tern|KWGG|pc|42
+Sternula antillarum|Least Tern|tern|KWCC|c|35
+Thalasseus maximus|Royal Tern|tern|KWCC|c|49
+Thalasseus elegans|Elegant Tern|tern|KWCG|c|45
+Chlidonias niger|Black Tern|tern|KKCC|p|39
+Gygis candida|Blue-billed White-Tern|tern|WWWW|cs|39
+Anous stolidus|Brown Noddy|tern|EBBB|cs|42
+Anous minutus|Black Noddy|tern|WKKK|cs|38
+Rynchops niger|Black Skimmer|tern|KWKK|c|47
+Uria aalge|Common Murre|auk|KWKK|cs|42
+Cepphus columba|Pigeon Guillemot|auk|KKWK|cs|42
+Fratercula arctica|Atlantic Puffin|auk|KWKK|cs|42
+Fratercula corniculata|Horned Puffin|auk|KWXK|cs|44
+Fratercula cirrhata|Tufted Puffin|auk|KKKK|cs|45
+Sula sula|Red-footed Booby|ocean|WWWW|cs|49
+Sula leucogaster|Brown Booby|ocean|BWBB|cs|51
+Fregata magnificens|Magnificent Frigatebird|ocean|KRKK|cs|56
+Fregata minor|Great Frigatebird|ocean|KKKK|cs|55
+Ardenna pacifica|Wedge-tailed Shearwater|ocean|GWXX|cs|46
+Ardenna grisea|Sooty Shearwater|ocean|XGXX|s|46
+Fulmarus glacialis|Northern Fulmar|ocean|WWCC|cs|47
+Stercorarius parasiticus|Parasitic Jaeger|ocean|KWBB|cs|48
+Phaethon lepturus|White-tailed Tropicbird|ocean|WWWK|cs|47
+Phaethon rubricauda|Red-tailed Tropicbird|ocean|WWWW|cs|49
+Larus heermanni|Heermann’s Gull|gull|WGGX|c|45
+Corvus ossifragus|Fish Crow|plain|KKXK|wc|54
+Anthus rubescens|American Pipit|streak|GEBG|fc|39
+Parkesia motacilla|Louisiana Waterthrush|streak|BWBB|wp|40
+Polioptila melanura|Black-tailed Gnatcatcher|ring|XCGK|f|35
+Melozone fusca|Canyon Towhee|plain|UBGB|yf|47|s
+Icteria virens|Yellow-breasted Chat|ring|OYOX|wf|44
+Alectoris chukar|Chukar|grouse|GEGB|f|48
+Spiza americana|Dickcissel|meadow|GYEB|f|41
+Arenaria melanocephala|Black Turnstone|wader|KWXX|c|38
+Anarhynchus nivosus|Snowy Plover|wader|WWEG|c|34
+Ammodramus savannarum|Grasshopper Sparrow|streak|UEGB|f|38
+Aphelocoma wollweberi|Mexican Jay|scrub|LCGL|yw|55|s
