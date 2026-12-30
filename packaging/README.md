@@ -19,3 +19,5 @@ sh packaging/build.sh all
 The Windows build downloads the pinned Python runtime, wheels and GTK 3 bundle, verifies their SHA-256 hashes, then uses NSIS to create an unsigned x64 installer. Runtime notices and library licenses ship with the installer. Both builds use the same local game code and datasets.
 
 The finished downloads and a checksum file are in `dist/`. Package timestamps can differ between builds. Use the checksums published alongside a release to verify the official downloads.
+
+Both builds preserve the source layout. When adding a runtime module or resource, include it in [runtime.py](runtime.py). Each build copies only its own location provider.

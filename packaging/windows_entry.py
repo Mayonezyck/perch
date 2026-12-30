@@ -26,7 +26,7 @@ def run():
     with guest as folder:
         if folder:
             os.environ["PERCH_DATA"] = folder
-        import perch
+        from src.ui import perch
 
         opts = perch.Gtk.Settings.get_default()
         if opts:

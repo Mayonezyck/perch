@@ -47,7 +47,7 @@ This Windows build includes Python from python.org, the GTK 3 runtime and PyGObj
 - [Noto fonts](https://github.com/notofonts)
 """
 (app / "Guide.md").write_text(s, encoding="utf8")
-(app / "coverage.md").write_bytes(Path("../coverage.md").read_bytes())
+(app / "coverage.md").write_bytes(Path("../docs/coverage.md").read_bytes())
 lines = []
 for f in sorted(app.rglob("*"), key=lambda p: len(p.parts), reverse=True):
     if (

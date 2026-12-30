@@ -2,7 +2,8 @@
 
 from gi.repository import Gio, GLib
 import secrets
-from places import from_fix
+
+from src.services.places import from_fix
 
 BUS = "org.freedesktop.portal.Desktop"
 PATH = "/org/freedesktop/portal/desktop"

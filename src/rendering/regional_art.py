@@ -2,8 +2,9 @@
 
 from functools import lru_cache
 import math
-from art import at_size, blank, outlined, Pen, tone
-from birds import BIRDS
+
+from src.rendering.art import at_size, blank, outlined, Pen, tone
+from src.simulation.birds import BIRDS
 
 
 @lru_cache(12)

@@ -12,16 +12,21 @@ gi.require_version("Gtk", "3.0")
 gi.require_version("Gdk", "3.0")
 gi.require_version("PangoCairo", "1.0")
 from gi.repository import Gtk, Gdk, GLib, GdkPixbuf, Pango
-import hitarea
-import art, places, scenes, habitats, atmosphere, weather
-from common import life_count, SHELTER_GOAL
-from places import ROOT, ROCHESTER
-from client import Client
-from birds import BIRDS, FOODS, NOCTURNAL
+
+from src import ASSETS
+from src.common import life_count, SHELTER_GOAL
+from src.rendering import art, atmosphere, scenes
+from src.services import places, weather
+from src.services.client import Client
+from src.services.places import ROCHESTER
+from src.simulation import habitats
+from src.simulation.birds import BIRDS, FOODS, NOCTURNAL
+from src.ui import hitarea
+
 if sys.platform == "win32":
-    from win_location import Locator
+    from src.services.win_location import Locator
 else:
-    from location import Locator
+    from src.services.location import Locator
 
 PREVIEW = "Cardinalis cardinalis"
 FOOD_HINTS = {
@@ -172,7 +177,7 @@ def bounds(win=None):
 
 def style_setup():
     css = Gtk.CssProvider()
-    css.load_from_path(str(ROOT / "style.css"))
+    css.load_from_path(str(ASSETS / "style.css"))
     Gtk.StyleContext.add_provider_for_screen(
         Gdk.Screen.get_default(), css, Gtk.STYLE_PROVIDER_PRIORITY_APPLICATION
     )
@@ -1514,7 +1519,7 @@ def main():
     args = parser.parse_args()
     GLib.set_prgname("perch")
     GLib.set_application_name("Perch")
-    from common import DATA
+    from src.common import DATA
 
     DATA.mkdir(parents=True, exist_ok=True, mode=0o700)
     lock = (DATA / "running").open("a+b")

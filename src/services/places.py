@@ -4,11 +4,11 @@ import gzip
 import math
 import unicodedata
 from functools import lru_cache
-from pathlib import Path
 from typing import NamedTuple
 from zoneinfo import ZoneInfo
 
-ROOT = Path(__file__).resolve().parent
+from src import BUNDLED_DATA
+
 ROCHESTER = 5134086
 
 
@@ -42,7 +42,7 @@ class City(NamedTuple):
 @lru_cache(1)
 def cities():
     db = {}
-    with gzip.open(ROOT / "cities.tsv.gz", "rt", encoding="utf8") as f:
+    with gzip.open(BUNDLED_DATA / "cities.tsv.gz", "rt", encoding="utf8") as f:
         for row in f:
             i, n, a, c, r, x, y, p, z = row.rstrip("\n").split("\t")
             db[int(i)] = City(int(i), n, a, c, r, float(x), float(y), int(p), z)

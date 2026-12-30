@@ -4,7 +4,10 @@ import time
 import tempfile
 from pathlib import Path
 from unittest import TestCase, mock
-import art, birds, server, scenes, habitats, places
+
+from src.rendering import art, scenes
+from src.services import places, server
+from src.simulation import birds, encounters, habitats
 
 ROC = places.cities()[places.ROCHESTER]
 
@@ -71,8 +74,8 @@ class FieldGuide(TestCase):
             tempfile.TemporaryDirectory() as folder,
             mock.patch.object(server, "DATA", Path(folder)),
             mock.patch.object(server, "conditions", return_value=data),
-            mock.patch.object(server, "solar", return_value=(now - 3600, now + 24000)),
-            mock.patch.object(server.random, "random", return_value=0),
+            mock.patch.object(encounters, "solar", return_value=(now - 3600, now + 24000)),
+            mock.patch.object(encounters.random, "random", return_value=0),
         ):
             payload = dict(city=ROC.id, habitat="field")
             r = server.watch(payload, "a" * 32)

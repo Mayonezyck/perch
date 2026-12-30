@@ -2,7 +2,7 @@
 
 ![Four Perch habitats at desktop scale](habitats.gif)
 
-See the [playtest guide](PLAYTEST.md) for installation and troubleshooting. To launch from source on Linux, run `/usr/bin/python3 -B perch.py` from the repository root. Starting Perch again reopens the controls.
+See the [playtest guide](PLAYTEST.md) for installation and troubleshooting. To launch from source on Linux, run `/usr/bin/python3 -B -m src` from the repository root. Starting Perch again reopens the controls.
 
 ## First watch
 
@@ -78,11 +78,11 @@ The atlas is a compressed, reduced [GeoNames cities15000](https://www.geonames.o
 
 ## Local API and tests
 
-By default the launcher starts an HTTP server on a free loopback port inside the app and shuts it down on quit. No cloud endpoint is deployed. To run the same service and widget as separate processes, use these commands in two terminals from this directory.
+By default the launcher starts an HTTP server on a free loopback port inside the app and shuts it down on quit. No cloud endpoint is deployed. To run the same service and widget as separate processes, use these commands in two terminals from the repository root.
 
 ```sh
-/usr/bin/python3 -B server.py --port 48731
-/usr/bin/python3 -B perch.py --port 48731
+/usr/bin/python3 -B -m src.services.server --port 48731
+/usr/bin/python3 -B -m src --port 48731
 ```
 
 `GET /health` checks the service. `POST /v1/watch` takes JSON, a 32-character lowercase hexadecimal `X-Perch-Session` header and a GeoNames city ID. This example requires no external connection.
@@ -95,4 +95,4 @@ Omit `offline` for live conditions. The server validates `habitat` against the m
 
 The server is for local use. The session token separates stations and does not authenticate users for public hosting.
 
-Tested on Ubuntu 24.04, GNOME X11, using the system Python, GTK 3, PyGObject, Pillow and system time zones. Other window managers, especially Wayland compositors, may limit positioning or always-on-top behavior. Run offline tests with `/usr/bin/python3 -B -m unittest -v`.
+Tested on Ubuntu 24.04, GNOME X11, using the system Python, GTK 3, PyGObject, Pillow and system time zones. Other window managers, especially Wayland compositors, may limit positioning or always-on-top behavior. Run offline tests from the repository root with `/usr/bin/python3 -B -m unittest discover -v`.

@@ -4,7 +4,9 @@ from functools import lru_cache
 import gzip
 import math
 from urllib.parse import urlencode
-from places import ROOT, ROCHESTER
+
+from src import BUNDLED_DATA
+from src.services.places import ROCHESTER
 
 RADIUS_KM = 30
 NAMES = {
@@ -59,7 +61,7 @@ def survey(place, fetch):
 
 @lru_cache(maxsize=1)
 def land():
-    with gzip.open(ROOT / "land.bits.gz", "rb") as f:
+    with gzip.open(BUNDLED_DATA / "land.bits.gz", "rb") as f:
         return f.read()
 
 
@@ -98,7 +100,7 @@ def options(place, counts):
 
 def local_snapshot(place):
     if place.id == ROCHESTER and not place.grid:
-        from common import read
+        from src.common import read
 
-        return read(ROOT / "rochester-map.json")
+        return read(BUNDLED_DATA / "rochester-map.json")
     return None

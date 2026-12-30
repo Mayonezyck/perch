@@ -26,6 +26,6 @@ SHELTER_GOAL = 10
 
 
 def life_count(journal):
-    from birds import BIRDS
+    from src.simulation.birds import BIRDS
 
     return len({r["key"] for r in journal if r.get("mode") in ("manual", "follow") and r.get("key") in BIRDS})

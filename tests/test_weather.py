@@ -6,8 +6,11 @@ import time
 from unittest import TestCase, mock
 from urllib.parse import parse_qs, urlparse
 
-import art, atmosphere, client, common, places, scenes, server, weather
-from birds import BIRDS
+from src import common
+from src.rendering import art, atmosphere, scenes
+from src.services import client, places, server, weather
+from src.simulation import encounters
+from src.simulation.birds import BIRDS
 
 ROC = places.cities()[places.ROCHESTER]
 CARD = "Cardinalis cardinalis"
@@ -193,8 +196,8 @@ class Shelter(TestCase):
         )
         with (
             mock.patch.object(server, "conditions", return_value=data),
-            mock.patch.object(server, "solar", return_value=(now - 3600, now + 20000)),
-            mock.patch.object(server.random, "random", return_value=0),
+            mock.patch.object(encounters, "solar", return_value=(now - 3600, now + 20000)),
+            mock.patch.object(encounters.random, "random", return_value=0),
         ):
             r = self.widget.poll(ROC, False, habitat="yard")
             self.assertEqual(r["sky"]["effect"], "storm")
@@ -208,18 +211,18 @@ class Shelter(TestCase):
             self.assertEqual(r["visit"]["key"], CARD)
             self.assertEqual(self.widget.poll(ROC, False, habitat="yard")["visit"]["id"], r["visit"]["id"])
             self.assertEqual(self.widget.poll(ROC, False, habitat="pond")["status"], "storm")
-            with mock.patch.object(server, "solar", return_value=(now - 40000, now - 5000)):
+            with mock.patch.object(encounters, "solar", return_value=(now - 40000, now - 5000)):
                 r = self.widget.poll(ROC, False, habitat="yard")
                 self.assertEqual(r["status"], "night")
                 self.assertIsNone(r["visit"])
 
     def test_shelter_tuning_preserves_daylight(self):
-        self.assertEqual(server.activity(2, SUN, STORM, True), 0)
+        self.assertEqual(encounters.activity(2, SUN, STORM, True), 0)
         for storm in (STORM, dict(STORM, code=0, wind=60), dict(STORM, code=3, gust=85)):
-            self.assertEqual(server.activity(8000, SUN, storm), 0)
+            self.assertEqual(encounters.activity(8000, SUN, storm), 0)
             self.assertAlmostEqual(
-                server.activity(8000, SUN, storm, True), 0.15 * server.activity(8000, SUN, None)
+                encounters.activity(8000, SUN, storm, True), 0.15 * encounters.activity(8000, SUN, None)
             )
         for w in (dict(STORM, code=63), dict(STORM, code=73), dict(STORM, code=0, rain=0)):
             self.assertTrue(weather.needs_cover(w))
-            self.assertGreater(server.activity(8000, SUN, w, True), server.activity(8000, SUN, w))
+            self.assertGreater(encounters.activity(8000, SUN, w, True), encounters.activity(8000, SUN, w))

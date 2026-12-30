@@ -2,10 +2,12 @@
 
 import math
 from functools import lru_cache
-from birds import BIRDS, REGIONAL, SWIMMERS, DUCK_COLORS
-import regional_art as regional
-from art import Pen, blank, outlined, at_size, INK, tone, bird, tray
+
 from PIL import Image, ImageDraw
+
+from src.rendering import regional_art as regional
+from src.rendering.art import Pen, blank, outlined, at_size, INK, tone, bird, tray
+from src.simulation.birds import BIRDS, REGIONAL, SWIMMERS, DUCK_COLORS
 
 milk = "#fffced"
 light = "#ffffff"

@@ -3,8 +3,9 @@
 from PIL import Image, ImageDraw, ImageFilter
 from functools import lru_cache
 from random import Random
-from birds import BIRDS
-import plumage
+
+from src.rendering import plumage
+from src.simulation.birds import BIRDS
 
 INK = "#28202a"
 PALETTE = dict(

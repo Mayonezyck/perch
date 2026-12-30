@@ -4,7 +4,8 @@ import math
 from functools import lru_cache
 from random import Random
 from PIL import Image, ImageDraw
-from art import at_size, blank, outlined, Pen
+
+from src.rendering.art import at_size, blank, outlined, Pen
 
 TAU = math.tau
 LAND = ("yard", "woods")

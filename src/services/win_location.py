@@ -3,7 +3,8 @@ from datetime import timedelta
 import time
 
 from gi.repository import GLib
-from places import from_fix
+
+from src.services.places import from_fix
 
 UNAVAILABLE = "Windows location is unavailable. Choose a city or check Location in Windows Settings."
 

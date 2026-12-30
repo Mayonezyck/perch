@@ -6,10 +6,14 @@ from urllib.error import HTTPError
 import tempfile
 import time
 from pathlib import Path
-import client, server, places, habitats, scenes
-from birds import BIRDS, HABITAT_BIRDS, NOCTURNAL
+
 from gi.repository import GLib
-from location import Locator
+
+from src.rendering import scenes
+from src.services import client, places, server
+from src.services.location import Locator
+from src.simulation import encounters, habitats
+from src.simulation.birds import BIRDS, HABITAT_BIRDS, NOCTURNAL
 
 ROC = places.cities()[places.ROCHESTER]
 PACIFIC = places.from_fix(0, -140)
@@ -130,8 +134,8 @@ class HabitatAPI(TestCase):
         now = int(time.time())
         with (
             mock.patch.object(server, "conditions", return_value=data),
-            mock.patch.object(server, "solar", return_value=(now - 20000, now - 3600)),
-            mock.patch.object(server.random, "random", return_value=0),
+            mock.patch.object(encounters, "solar", return_value=(now - 20000, now - 3600)),
+            mock.patch.object(encounters.random, "random", return_value=0),
         ):
             r = self.c.poll(ROC, False, habitat="pond")
             self.assertEqual(r["habitat"], "woods")

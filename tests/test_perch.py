@@ -1,4 +1,4 @@
-"""Offline regression checks. Run with /usr/bin/python3 -B -m unittest in this directory."""
+"""Offline regression checks. Run with /usr/bin/python3 -B -m unittest from the repository root."""
 
 from unittest import TestCase, mock
 from datetime import date, datetime
@@ -7,8 +7,11 @@ from pathlib import Path
 from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 from gi.repository import GLib
-import server, places, client, art, location
-from birds import BIRDS
+
+from src.rendering import art
+from src.services import client, location, places, server
+from src.simulation import encounters
+from src.simulation.birds import BIRDS
 
 CARD = "Cardinalis cardinalis"
 GOLD = "Spinus tristis"
@@ -22,48 +25,48 @@ class Model(TestCase):
             pool = server.EXAMPLE[str(month)]
             self.assertTrue(set(pool) <= set(BIRDS))
             self.assertGreater(len(pool), 25)
-        self.assertEqual(server.activity(50, SUN, None), 0)
-        self.assertEqual(server.activity(36601, SUN, None), 0)
-        self.assertGreater(server.activity(6300, SUN, None), server.activity(20000, SUN, None))
-        sunrise, sunset = server.solar(R, date(2026, 12, 29))
+        self.assertEqual(encounters.activity(50, SUN, None), 0)
+        self.assertEqual(encounters.activity(36601, SUN, None), 0)
+        self.assertGreater(encounters.activity(6300, SUN, None), encounters.activity(20000, SUN, None))
+        sunrise, sunset = encounters.solar(R, date(2026, 12, 29))
         self.assertEqual(datetime.fromtimestamp(sunrise, R.tz).hour, 7)
         self.assertEqual(datetime.fromtimestamp(sunset, R.tz).hour, 16)
 
     def test_weather(self):
         calm = dict(c=12, rain=0, wind=10, code=1)
         rain = dict(calm, rain=0.75, wind=23, code=63)
-        self.assertLess(server.activity(8000, SUN, rain), server.activity(8000, SUN, calm))
-        self.assertEqual(server.activity(8000, SUN, dict(calm, code=95)), 0)
+        self.assertLess(encounters.activity(8000, SUN, rain), encounters.activity(8000, SUN, calm))
+        self.assertEqual(encounters.activity(8000, SUN, dict(calm, code=95)), 0)
 
     def test_food_never_invents_birds(self):
         pool = {CARD: 40, GOLD: 40}
-        baseline = server.weights(pool, "-", None, False)
-        n = server.weights(pool, "n", None, False)
+        baseline = encounters.weights(pool, "-", None, False)
+        n = encounters.weights(pool, "n", None, False)
         self.assertEqual(set(n), set(pool))
         self.assertAlmostEqual(n[CARD], baseline[CARD])
         self.assertAlmostEqual(n[GOLD] / baseline[GOLD], 1.22)
 
     def test_stable_visits_quiet_and_expiry(self):
         pool = {CARD: 40}
-        state = server.evolve({}, 7000, pool, SUN, None, practice=True)
+        state = encounters.evolve({}, 7000, pool, SUN, None, practice=True)
         self.assertEqual(state["portions"], 23)
         self.assertEqual(state["visit"]["key"], CARD)
         visit = state["visit"]["id"]
         for i in range(20):
-            state = server.evolve(state, 7001, pool, SUN, None)
+            state = encounters.evolve(state, 7001, pool, SUN, None)
             self.assertEqual(state["visit"]["id"], visit)
             self.assertEqual(state["portions"], 23)
-        state = server.evolve(state, 7002, pool, SUN, None, offer="n")
+        state = encounters.evolve(state, 7002, pool, SUN, None, offer="n")
         self.assertIsNone(state["visit"])
-        self.assertIsNone(server.evolve(state, 7091, pool, SUN, None)["visit"])
-        self.assertEqual(server.evolve(state, 7002 + 86400, pool, SUN, None)["food"], "-")
+        self.assertIsNone(encounters.evolve(state, 7091, pool, SUN, None)["visit"])
+        self.assertEqual(encounters.evolve(state, 7002 + 86400, pool, SUN, None)["food"], "-")
 
     def test_offline_day(self):
         rng = random.Random(16)
         state = {}
         arrivals = set()
         for now in range(0, 43000, 5):
-            state = server.evolve(state, now, server.EXAMPLE["12"], SUN, None, rng=rng)
+            state = encounters.evolve(state, now, server.EXAMPLE["12"], SUN, None, rng=rng)
             if state["visit"]:
                 self.assertTrue(2700 <= now < 36600)
                 self.assertIn(state["visit"]["key"], server.EXAMPLE["12"])

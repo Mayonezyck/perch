@@ -1,5 +1,7 @@
 from pathlib import Path
-import base64, hashlib, subprocess, sys, zipfile, os
+import base64, hashlib, subprocess, sys, zipfile
+
+from runtime import FILES
 
 here = Path(__file__).resolve().parent
 out = here.parent / "dist"
@@ -7,8 +9,11 @@ subprocess.run([sys.executable, "-B", str(here / "build_linux.py")], check=True)
 payload = (out / "Perch-Linux.zip").read_bytes()
 with zipfile.ZipFile(out / "Perch-Linux.zip") as z:
     assert not z.testzip()
-    for name in z.namelist():
-        assert len(name.split("/")) <= 3 and name.startswith("Perch/") and ".." not in name
+    expected = {f"Perch/app/{name}" for name in FILES}
+    expected.update({"Perch/app/src/services/location.py", "Perch/app/launch.py"})
+    docs = ("START HERE.txt", "Guide.md", "PLAYTEST.md", "coverage.md")
+    expected.update(f"Perch/{name}" for name in ("Play.sh", *docs))
+    assert set(z.namelist()) == expected
 launcher = """#!/bin/sh
 # Perch 0.2.0  |  Linux desktop playtest. Run with sh Perch-Linux.sh
 set -eu

@@ -3,9 +3,10 @@
 from datetime import datetime
 import json, time, secrets
 from urllib.request import build_opener, ProxyHandler, Request, HTTPRedirectHandler
-from common import read, save, DATA, life_count, SHELTER_GOAL
-import weather
-from places import lookup
+
+from src.common import read, save, DATA, life_count, SHELTER_GOAL
+from src.services import weather
+from src.services.places import lookup
 
 
 class NoRedirect(HTTPRedirectHandler):
@@ -22,7 +23,7 @@ class Client:
         self.data.setdefault("journal", [])
         self.data.setdefault("size", 2)
         if not port:
-            import server
+            from src.services import server
 
             self.daemon = server.start()
             port = self.daemon.server_port

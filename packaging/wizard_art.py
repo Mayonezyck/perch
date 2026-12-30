@@ -1,9 +1,9 @@
 from pathlib import Path
 import sys, random, math
 
-sys.path.insert(0, "..")
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from PIL import Image, ImageDraw
-import art
+from src.rendering import art
 
 im = Image.new("RGB", (82, 157), "#f7edcf")
 d = ImageDraw.Draw(im)

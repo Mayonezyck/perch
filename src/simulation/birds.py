@@ -2,6 +2,8 @@
 
 from typing import NamedTuple
 
+from src import BUNDLED_DATA
+
 
 class Species(NamedTuple):
     name: str
@@ -348,10 +350,8 @@ DUCK_COLORS = {}
 
 
 def load_regional():
-    from pathlib import Path
-
     sites = dict(y="yard", w="woods", p="pond", c="shore", s="sea", f="field")
-    for line in Path(__file__).with_name("regional.txt").read_text(encoding="utf8").splitlines():
+    for line in (BUNDLED_DATA / "regional.txt").read_text(encoding="utf8").splitlines():
         if not line or line.startswith("#"):
             continue
         key, name, look, colors, codes, width, *options = line.split("|")

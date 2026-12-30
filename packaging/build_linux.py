@@ -1,9 +1,10 @@
 from pathlib import Path
-import shutil, subprocess, zipfile, re, os
+import shutil, subprocess, zipfile, re
+
+from runtime import ROOT, copy_game
 
 here = Path(__file__).resolve().parent
-src = here.parent
-out = src / "dist"
+out = ROOT / "dist"
 out.mkdir(exist_ok=True)
 pkg = here / "build"
 portable = here / "portable" / "Perch"
@@ -35,32 +36,7 @@ def put(p, q):
     q.chmod(0o644)
 
 
-files = [
-    "art.py",
-    "atmosphere.py",
-    "birds.py",
-    "client.py",
-    "common.py",
-    "habitats.py",
-    "hitarea.py",
-    "location.py",
-    "perch.py",
-    "places.py",
-    "plumage.py",
-    "regional_art.py",
-    "scenes.py",
-    "server.py",
-    "weather.py",
-    "style.css",
-    "cities.tsv.gz",
-    "icon.png",
-    "land.bits.gz",
-    "regional.txt",
-    "rochester-map.json",
-    "rochester.json",
-]
-for name in files:
-    put(src / name, app / name)
+copy_game(app, "location")
 write(
     app / "launch.py",
     '''"""Run Perch normally, or open an isolated, disposable guest profile."""
@@ -79,7 +55,7 @@ def run():
         if guest:
             os.environ["PERCH_DATA"]=folder
         try:
-            import perch
+            from src.ui import perch
         except (ImportError, OSError, ValueError) as exc:
             import subprocess
             import shutil
@@ -118,7 +94,7 @@ Name=Play as guest
 Exec=/usr/bin/perch-widget --guest
 """,
 )
-put(src / "icon.png", usr / "share/icons/hicolor/96x96/apps/perch-widget.png")
+put(ROOT / "assets/icon.png", usr / "share/icons/hicolor/96x96/apps/perch-widget.png")
 subprocess.run(["desktop-file-validate", str(usr / "share/applications/perch-widget.desktop")], check=True)
 write(portable / "Play.sh", launcher.replace("APPDIR", "app"), 0o755)
 shutil.copytree(app, portable / "app", dirs_exist_ok=True)
@@ -176,11 +152,12 @@ For an isolated guest session, run perch-widget --guest.
 """
     + intro,
 )
-guide = (src / "GUIDE.md").read_text().split("## Local API and tests")[0]
+guide = (ROOT / "docs/GUIDE.md").read_text().split("## Local API and tests")[0]
 guide = re.sub(r"^!\[.*?\]\(.*?\)\n\n", "", guide, flags=re.M)
 for d in [portable, docs]:
     write(d / "Guide.md", guide)
-    put(src / "coverage.md", d / "coverage.md")
+    put(ROOT / "docs/PLAYTEST.md", d / "PLAYTEST.md")
+    put(ROOT / "docs/coverage.md", d / "coverage.md")
 write(docs / "copyright", guide[guide.index("## Where you can watch") :])
 for d in [pkg, *pkg.rglob("*")]:
     if d.is_dir():
@@ -215,4 +192,4 @@ for tree in (portable, pkg):
         if f.is_file():
             assert f.name not in ("perch.json", "running", "show")
             assert b"/home/" not in f.read_bytes()
-print("No personal paths or save files. Runtime files:", len(files) + 1)
+print("No personal paths or save files. Runtime files:", sum(f.is_file() for f in app.rglob("*")))
